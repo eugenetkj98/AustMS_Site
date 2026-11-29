@@ -53,7 +53,7 @@
 - name: Dr Alex Tam
   organiser: true
   institution: Adelaide University
-  photo: "/assets/speakers/Alex_Tam.jpg"
+  photo: "/assets/speakers/Alex_Tam.png"
   bio: >-
     Alex Tam is an applied mathematician and mathematical biologist, working as a Senior Lecturer at Adelaide University. He is an AustMS Early Career Representative and current ARC DECRA Fellow.
 
@@ -65,7 +65,7 @@
 
 - name: Dr Michael Hartley
   institution: DUG Technology
-  photo: "/assets/speakers/Michael_Hartley.jpg"
+  photo: "/assets/speakers/Michael_Hartley.png"
   bio: >-
     Michael Hartley completed his PhD under Cheryl Praeger in 1996, and spent his early career in academia in Malaysia. He now works as a mathematician in the energy industry in Perth, as well as maintaining a website of maths games for parents and educators of primary-aged kids.
 
@@ -77,9 +77,9 @@
 
 - name: Dr Geoffrey Pearce
   institution: Perth Modern School
-  photo: ""
+  photo: "/assets/speakers/Geoff_Pearce.png"
   bio: >-
-    Geoffrey Pearce completed a PhD under Cheryl Praeger, and is currently a mathematics teacher at Perth Modern School. He contributes to the public discussion of mathematics, most recently through a colloquium talk about modular origami.
+    Geoffrey Pearce completed a PhD in group theory and combinatorics in 2007, under the supervision of Cheryl Praeger and John Bamberg. He works as a secondary maths teacher at Perth Modern School, and he especially enjoys helping mathematically gifted students find ways to engage with mathematical ideas that interest and inspire them.
 
 - name: Dr Julia Collins
   institution: Edith Cowan University (ECU)
@@ -115,18 +115,18 @@
   institution: University of New South Wales (UNSW)
   photo: "/assets/speakers/Dominic_Matan.jpg"
   bio: >-
-    Dominic Matan is a PhD student in pure mathematics and a tutor at the School of Mathematics and Statistics, the University of New South Wales Sydney. His PhD project is under the primary supervision of Professor Daniel Chan and secondary supervision of Dr. Behrouz Taji. 
+    Dominic Matan is a PhD student in pure mathematics and a tutor at the School of Mathematics and Statistics, UNSW Sydney. His PhD project is under the primary supervision of Professor Daniel Chan and secondary supervision of Dr. Behrouz Taji. 
 
 - name: Dr Yudhi Bunjamin
   organiser: true
   institution: University of New South Wales (UNSW)
-  photo: "/assets/speakers/Yudhi_Bunjamin.jpg"
+  photo: "/assets/speakers/Yudhi_Bunjamin.png"
   bio: >-
-    Yudhi Bunjamin is an Associate Lecturer at the University of New South Wales Sydney. His research interests are in combinatorial design theory, and he completed a PhD under Professor Catherine Greenhill, Dr. Diana Combe, and Dr. Julian Abel. As a current AustMS Early Career Representative, he is interested in mathematical communication, and hosts the Neumann Talk podcast.
+    Yudhi Bunjamin is an Associate Lecturer at UNSW Sydney. His research interests are in combinatorial design theory, and he completed a PhD under Professor Catherine Greenhill, Dr Diana Combe, and Dr Julian Abel. He is a current AustMS Early Career Representative. He is also interested in mathematical communication and outreach, and hosts The Neumann Talk podcast.
 
 - name: Dr Eugene Tan
   organiser: true
   institution: The Kids Research Institute Australia
-  photo: "/assets/speakers/Eugene_Tan.jpg"
+  photo: "/assets/speakers/Eugene_Tan.png"
   bio: >-
     Eugene Tan is a Research Officer at The Kids Research Institute Australia. He is an applied mathematician with a background in agent-based models, time series analysis and embedding theory. Eugene is interested in the study of emergent dynamics in complex systems, with a particular focus on disease spread on social networks. He is the Local Organiser of the 2026 ECW.

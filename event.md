@@ -28,7 +28,7 @@ details:
 {% include program.html %}
 </div>
 
-The program may change on the day. The digital [booklet]({{ '/booklet.html' | relative_url }}) is the latest version.
+The digital [booklet]({{ '/booklet.html' | relative_url }}) also contains the latest version of the program.
 {: .note}
 
 The communication workshops run in parallel. *How to Give a Bad Presentation* is recommended for honours, masters and PhD students who are not yet close to submission, non-research-focused individuals, and researchers who do not intend to stay in Australia. *Industry and Research Funding* is recommended for PhD students close to submission, postdocs and ECRs, particularly those interested in an academic research career in Australia.

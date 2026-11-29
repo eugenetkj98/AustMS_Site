@@ -107,13 +107,13 @@
 
 - name: Max Orchard
   institution: The University of Queensland
-  photo: ""
+  photo: "/assets/speakers/Max_Orchard.jpg"
   bio: >-
     Max Orchard is a PhD student at the University of Queensland. He is studying Riemannian geometry and geodesics using symmetries under the supervision of Artem Pulemotov, Timothy Buttsworth, and Ramiro Lafuente.
 
 - name: Dominic Matan
   institution: University of New South Wales (UNSW)
-  photo: ""
+  photo: "/assets/speakers/Dominic_Matan.jpg"
   bio: >-
     Dominic Matan is a PhD student in pure mathematics and a tutor at the School of Mathematics and Statistics, UNSW Sydney. His PhD project is under the primary supervision of Professor Daniel Chan and secondary supervision of Dr. Behrouz Taji. 
 
